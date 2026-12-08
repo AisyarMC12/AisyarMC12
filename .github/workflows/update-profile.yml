@@ -9,6 +9,11 @@ on:
     paths-ignore:
       - "assets/generated/**"
 
+# Prevent overlapping runs from racing to push generated files.
+concurrency:
+  group: update-profile-graphics-${{ github.ref }}
+  cancel-in-progress: false
+
 permissions:
   contents: write
 
@@ -36,4 +41,16 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add assets/generated
           git commit -m "chore(profile): update observation data [skip ci]"
-          git push
+
+          # Rebase on the latest main and retry if another push wins the race.
+          for attempt in 1 2 3; do
+            git fetch origin main
+            git rebase origin/main
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            echo "Push attempt $attempt failed; retrying..."
+          done
+
+          echo "Could not push generated graphics after 3 attempts."
+          exit 1
