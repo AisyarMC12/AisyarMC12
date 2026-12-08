@@ -1,28 +1,28 @@
 {
-  "generatedAt": "2026-12-08T13:24:38.283Z",
+  "generatedAt": "2026-12-08T13:31:05.965Z",
   "year": 2026,
   "range": {
-    "from": "2025-12-08T13:24:38.000Z",
-    "to": "2026-12-08T13:24:38.283Z"
+    "from": "2025-12-08T13:31:05.000Z",
+    "to": "2026-12-08T13:31:05.965Z"
   },
   "user": {
-    "login": "Vasysik",
-    "name": "Amadeus",
-    "url": "https://github.com/Vasysik",
-    "repositories": 39,
-    "followers": 116
+    "login": "AisyarMC12",
+    "name": "Aisyar MC",
+    "url": "https://github.com/AisyarMC12",
+    "repositories": 3,
+    "followers": 1
   },
   "totals": {
-    "contributions": 754,
-    "commits": 499,
-    "pullRequests": 64,
-    "issues": 25,
-    "reviews": 2,
-    "restricted": 145,
-    "stars": 46,
-    "forks": 37
+    "contributions": 62,
+    "commits": 55,
+    "pullRequests": 2,
+    "issues": 0,
+    "reviews": 0,
+    "restricted": 0,
+    "stars": 0,
+    "forks": 0
   },
-  "divergence": "0.900808",
+  "divergence": "1.008642",
   "calendar": [
     {
       "date": "2025-12-08",
@@ -44,19 +44,19 @@
     },
     {
       "date": "2025-12-11",
-      "contributionCount": 2,
+      "contributionCount": 0,
       "weekday": 4,
       "weekIndex": 0
     },
     {
       "date": "2025-12-12",
-      "contributionCount": 1,
+      "contributionCount": 0,
       "weekday": 5,
       "weekIndex": 0
     },
     {
       "date": "2025-12-13",
-      "contributionCount": 13,
+      "contributionCount": 0,
       "weekday": 6,
       "weekIndex": 0
     },
@@ -182,7 +182,7 @@
     },
     {
       "date": "2026-01-03",
-      "contributionCount": 1,
+      "contributionCount": 0,
       "weekday": 6,
       "weekIndex": 3
     },
@@ -326,25 +326,25 @@
     },
     {
       "date": "2026-01-27",
-      "contributionCount": 9,
+      "contributionCount": 0,
       "weekday": 2,
       "weekIndex": 7
     },
     {
       "date": "2026-01-28",
-      "contributionCount": 11,
+      "contributionCount": 0,
       "weekday": 3,
       "weekIndex": 7
     },
     {
       "date": "2026-01-29",
-      "contributionCount": 5,
+      "contributionCount": 0,
       "weekday": 4,
       "weekIndex": 7
     },
     {
       "date": "2026-01-30",
-      "contributionCount": 1,
+      "contributionCount": 0,
       "weekday": 5,
       "weekIndex": 7
     },
@@ -464,7 +464,7 @@
     },
     {
       "date": "2026-02-19",
-      "contributionCount": 1,
+      "contributionCount": 0,
       "weekday": 4,
       "weekIndex": 10
     },
@@ -560,25 +560,25 @@
     },
     {
       "date": "2026-03-07",
-      "contributionCount": 5,
+      "contributionCount": 0,
       "weekday": 6,
       "weekIndex": 12
     },
     {
       "date": "2026-03-08",
-      "contributionCount": 8,
+      "contributionCount": 0,
       "weekday": 0,
       "weekIndex": 13
     },
     {
       "date": "2026-03-09",
-      "contributionCount": 39,
+      "contributionCount": 0,
       "weekday": 1,
       "weekIndex": 13
     },
     {
       "date": "2026-03-10",
-      "contributionCount": 2,
+      "contributionCount": 0,
       "weekday": 2,
       "weekIndex": 13
     },
@@ -590,7 +590,7 @@
     },
     {
       "date": "2026-03-12",
-      "contributionCount": 8,
+      "contributionCount": 0,
       "weekday": 4,
       "weekIndex": 13
     },
@@ -614,13 +614,13 @@
     },
     {
       "date": "2026-03-16",
-      "contributionCount": 1,
+      "contributionCount": 0,
       "weekday": 1,
       "weekIndex": 14
     },
     {
       "date": "2026-03-17",
-      "contributionCount": 1,
+      "contributionCount": 0,
       "weekday": 2,
       "weekIndex": 14
     },
@@ -698,13 +698,13 @@
     },
     {
       "date": "2026-03-30",
-      "contributionCount": 1,
+      "contributionCount": 0,
       "weekday": 1,
       "weekIndex": 16
     },
     {
       "date": "2026-03-31",
-      "contributionCount": 1,
+      "contributionCount": 0,
       "weekday": 2,
       "weekIndex": 16
     },
@@ -722,7 +722,7 @@
     },
     {
       "date": "2026-04-03",
-      "contributionCount": 1,
+      "contributionCount": 0,
       "weekday": 5,
       "weekIndex": 16
     },
@@ -878,7 +878,7 @@
     },
     {
       "date": "2026-04-29",
-      "contributionCount": 2,
+      "contributionCount": 0,
       "weekday": 3,
       "weekIndex": 20
     },
@@ -890,13 +890,13 @@
     },
     {
       "date": "2026-05-01",
-      "contributionCount": 1,
+      "contributionCount": 0,
       "weekday": 5,
       "weekIndex": 20
     },
     {
       "date": "2026-05-02",
-      "contributionCount": 9,
+      "contributionCount": 0,
       "weekday": 6,
       "weekIndex": 20
     },
@@ -908,7 +908,7 @@
     },
     {
       "date": "2026-05-04",
-      "contributionCount": 10,
+      "contributionCount": 0,
       "weekday": 1,
       "weekIndex": 21
     },
@@ -1022,7 +1022,7 @@
     },
     {
       "date": "2026-05-23",
-      "contributionCount": 1,
+      "contributionCount": 0,
       "weekday": 6,
       "weekIndex": 23
     },
@@ -1058,7 +1058,7 @@
     },
     {
       "date": "2026-05-29",
-      "contributionCount": 1,
+      "contributionCount": 0,
       "weekday": 5,
       "weekIndex": 24
     },
@@ -1094,7 +1094,7 @@
     },
     {
       "date": "2026-06-04",
-      "contributionCount": 5,
+      "contributionCount": 0,
       "weekday": 4,
       "weekIndex": 25
     },
@@ -1166,7 +1166,7 @@
     },
     {
       "date": "2026-06-16",
-      "contributionCount": 3,
+      "contributionCount": 0,
       "weekday": 2,
       "weekIndex": 27
     },
@@ -1190,13 +1190,13 @@
     },
     {
       "date": "2026-06-20",
-      "contributionCount": 11,
+      "contributionCount": 0,
       "weekday": 6,
       "weekIndex": 27
     },
     {
       "date": "2026-06-21",
-      "contributionCount": 3,
+      "contributionCount": 0,
       "weekday": 0,
       "weekIndex": 28
     },
@@ -1208,43 +1208,43 @@
     },
     {
       "date": "2026-06-23",
-      "contributionCount": 5,
+      "contributionCount": 0,
       "weekday": 2,
       "weekIndex": 28
     },
     {
       "date": "2026-06-24",
-      "contributionCount": 3,
+      "contributionCount": 0,
       "weekday": 3,
       "weekIndex": 28
     },
     {
       "date": "2026-06-25",
-      "contributionCount": 17,
+      "contributionCount": 0,
       "weekday": 4,
       "weekIndex": 28
     },
     {
       "date": "2026-06-26",
-      "contributionCount": 8,
+      "contributionCount": 0,
       "weekday": 5,
       "weekIndex": 28
     },
     {
       "date": "2026-06-27",
-      "contributionCount": 4,
+      "contributionCount": 0,
       "weekday": 6,
       "weekIndex": 28
     },
     {
       "date": "2026-06-28",
-      "contributionCount": 11,
+      "contributionCount": 0,
       "weekday": 0,
       "weekIndex": 29
     },
     {
       "date": "2026-06-29",
-      "contributionCount": 10,
+      "contributionCount": 0,
       "weekday": 1,
       "weekIndex": 29
     },
@@ -1256,19 +1256,19 @@
     },
     {
       "date": "2026-07-01",
-      "contributionCount": 1,
+      "contributionCount": 0,
       "weekday": 3,
       "weekIndex": 29
     },
     {
       "date": "2026-07-02",
-      "contributionCount": 23,
+      "contributionCount": 0,
       "weekday": 4,
       "weekIndex": 29
     },
     {
       "date": "2026-07-03",
-      "contributionCount": 14,
+      "contributionCount": 0,
       "weekday": 5,
       "weekIndex": 29
     },
@@ -1280,43 +1280,43 @@
     },
     {
       "date": "2026-07-05",
-      "contributionCount": 3,
+      "contributionCount": 0,
       "weekday": 0,
       "weekIndex": 30
     },
     {
       "date": "2026-07-06",
-      "contributionCount": 15,
+      "contributionCount": 0,
       "weekday": 1,
       "weekIndex": 30
     },
     {
       "date": "2026-07-07",
-      "contributionCount": 22,
+      "contributionCount": 0,
       "weekday": 2,
       "weekIndex": 30
     },
     {
       "date": "2026-07-08",
-      "contributionCount": 6,
+      "contributionCount": 0,
       "weekday": 3,
       "weekIndex": 30
     },
     {
       "date": "2026-07-09",
-      "contributionCount": 9,
+      "contributionCount": 0,
       "weekday": 4,
       "weekIndex": 30
     },
     {
       "date": "2026-07-10",
-      "contributionCount": 2,
+      "contributionCount": 0,
       "weekday": 5,
       "weekIndex": 30
     },
     {
       "date": "2026-07-11",
-      "contributionCount": 3,
+      "contributionCount": 0,
       "weekday": 6,
       "weekIndex": 30
     },
@@ -1328,31 +1328,31 @@
     },
     {
       "date": "2026-07-13",
-      "contributionCount": 1,
+      "contributionCount": 0,
       "weekday": 1,
       "weekIndex": 31
     },
     {
       "date": "2026-07-14",
-      "contributionCount": 11,
+      "contributionCount": 0,
       "weekday": 2,
       "weekIndex": 31
     },
     {
       "date": "2026-07-15",
-      "contributionCount": 6,
+      "contributionCount": 0,
       "weekday": 3,
       "weekIndex": 31
     },
     {
       "date": "2026-07-16",
-      "contributionCount": 1,
+      "contributionCount": 0,
       "weekday": 4,
       "weekIndex": 31
     },
     {
       "date": "2026-07-17",
-      "contributionCount": 1,
+      "contributionCount": 0,
       "weekday": 5,
       "weekIndex": 31
     },
@@ -1370,31 +1370,31 @@
     },
     {
       "date": "2026-07-20",
-      "contributionCount": 15,
+      "contributionCount": 0,
       "weekday": 1,
       "weekIndex": 32
     },
     {
       "date": "2026-07-21",
-      "contributionCount": 4,
+      "contributionCount": 0,
       "weekday": 2,
       "weekIndex": 32
     },
     {
       "date": "2026-07-22",
-      "contributionCount": 2,
+      "contributionCount": 0,
       "weekday": 3,
       "weekIndex": 32
     },
     {
       "date": "2026-07-23",
-      "contributionCount": 10,
+      "contributionCount": 0,
       "weekday": 4,
       "weekIndex": 32
     },
     {
       "date": "2026-07-24",
-      "contributionCount": 5,
+      "contributionCount": 0,
       "weekday": 5,
       "weekIndex": 32
     },
@@ -1406,13 +1406,13 @@
     },
     {
       "date": "2026-07-26",
-      "contributionCount": 1,
+      "contributionCount": 0,
       "weekday": 0,
       "weekIndex": 33
     },
     {
       "date": "2026-07-27",
-      "contributionCount": 6,
+      "contributionCount": 0,
       "weekday": 1,
       "weekIndex": 33
     },
@@ -1466,7 +1466,7 @@
     },
     {
       "date": "2026-08-05",
-      "contributionCount": 1,
+      "contributionCount": 0,
       "weekday": 3,
       "weekIndex": 34
     },
@@ -1532,19 +1532,19 @@
     },
     {
       "date": "2026-08-16",
-      "contributionCount": 3,
+      "contributionCount": 0,
       "weekday": 0,
       "weekIndex": 36
     },
     {
       "date": "2026-08-17",
-      "contributionCount": 5,
+      "contributionCount": 0,
       "weekday": 1,
       "weekIndex": 36
     },
     {
       "date": "2026-08-18",
-      "contributionCount": 2,
+      "contributionCount": 0,
       "weekday": 2,
       "weekIndex": 36
     },
@@ -1556,43 +1556,43 @@
     },
     {
       "date": "2026-08-20",
-      "contributionCount": 1,
+      "contributionCount": 0,
       "weekday": 4,
       "weekIndex": 36
     },
     {
       "date": "2026-08-21",
-      "contributionCount": 2,
+      "contributionCount": 0,
       "weekday": 5,
       "weekIndex": 36
     },
     {
       "date": "2026-08-22",
-      "contributionCount": 22,
+      "contributionCount": 0,
       "weekday": 6,
       "weekIndex": 36
     },
     {
       "date": "2026-08-23",
-      "contributionCount": 4,
+      "contributionCount": 0,
       "weekday": 0,
       "weekIndex": 37
     },
     {
       "date": "2026-08-24",
-      "contributionCount": 12,
+      "contributionCount": 0,
       "weekday": 1,
       "weekIndex": 37
     },
     {
       "date": "2026-08-25",
-      "contributionCount": 16,
+      "contributionCount": 0,
       "weekday": 2,
       "weekIndex": 37
     },
     {
       "date": "2026-08-26",
-      "contributionCount": 15,
+      "contributionCount": 0,
       "weekday": 3,
       "weekIndex": 37
     },
@@ -1646,37 +1646,37 @@
     },
     {
       "date": "2026-09-04",
-      "contributionCount": 3,
+      "contributionCount": 0,
       "weekday": 5,
       "weekIndex": 38
     },
     {
       "date": "2026-09-05",
-      "contributionCount": 12,
+      "contributionCount": 0,
       "weekday": 6,
       "weekIndex": 38
     },
     {
       "date": "2026-09-06",
-      "contributionCount": 3,
+      "contributionCount": 0,
       "weekday": 0,
       "weekIndex": 39
     },
     {
       "date": "2026-09-07",
-      "contributionCount": 3,
+      "contributionCount": 0,
       "weekday": 1,
       "weekIndex": 39
     },
     {
       "date": "2026-09-08",
-      "contributionCount": 1,
+      "contributionCount": 0,
       "weekday": 2,
       "weekIndex": 39
     },
     {
       "date": "2026-09-09",
-      "contributionCount": 1,
+      "contributionCount": 0,
       "weekday": 3,
       "weekIndex": 39
     },
@@ -1760,7 +1760,7 @@
     },
     {
       "date": "2026-09-23",
-      "contributionCount": 4,
+      "contributionCount": 0,
       "weekday": 3,
       "weekIndex": 41
     },
@@ -1898,7 +1898,7 @@
     },
     {
       "date": "2026-10-16",
-      "contributionCount": 1,
+      "contributionCount": 0,
       "weekday": 5,
       "weekIndex": 44
     },
@@ -1928,19 +1928,19 @@
     },
     {
       "date": "2026-10-21",
-      "contributionCount": 4,
+      "contributionCount": 0,
       "weekday": 3,
       "weekIndex": 45
     },
     {
       "date": "2026-10-22",
-      "contributionCount": 8,
+      "contributionCount": 1,
       "weekday": 4,
       "weekIndex": 45
     },
     {
       "date": "2026-10-23",
-      "contributionCount": 1,
+      "contributionCount": 0,
       "weekday": 5,
       "weekIndex": 45
     },
@@ -1964,7 +1964,7 @@
     },
     {
       "date": "2026-10-27",
-      "contributionCount": 15,
+      "contributionCount": 0,
       "weekday": 2,
       "weekIndex": 46
     },
@@ -1982,7 +1982,7 @@
     },
     {
       "date": "2026-10-30",
-      "contributionCount": 1,
+      "contributionCount": 0,
       "weekday": 5,
       "weekIndex": 46
     },
@@ -2006,13 +2006,13 @@
     },
     {
       "date": "2026-11-03",
-      "contributionCount": 1,
+      "contributionCount": 0,
       "weekday": 2,
       "weekIndex": 47
     },
     {
       "date": "2026-11-04",
-      "contributionCount": 1,
+      "contributionCount": 0,
       "weekday": 3,
       "weekIndex": 47
     },
@@ -2030,31 +2030,31 @@
     },
     {
       "date": "2026-11-07",
-      "contributionCount": 3,
+      "contributionCount": 0,
       "weekday": 6,
       "weekIndex": 47
     },
     {
       "date": "2026-11-08",
-      "contributionCount": 1,
+      "contributionCount": 0,
       "weekday": 0,
       "weekIndex": 48
     },
     {
       "date": "2026-11-09",
-      "contributionCount": 3,
+      "contributionCount": 0,
       "weekday": 1,
       "weekIndex": 48
     },
     {
       "date": "2026-11-10",
-      "contributionCount": 3,
+      "contributionCount": 0,
       "weekday": 2,
       "weekIndex": 48
     },
     {
       "date": "2026-11-11",
-      "contributionCount": 1,
+      "contributionCount": 0,
       "weekday": 3,
       "weekIndex": 48
     },
@@ -2066,49 +2066,49 @@
     },
     {
       "date": "2026-11-13",
-      "contributionCount": 8,
+      "contributionCount": 0,
       "weekday": 5,
       "weekIndex": 48
     },
     {
       "date": "2026-11-14",
-      "contributionCount": 5,
+      "contributionCount": 0,
       "weekday": 6,
       "weekIndex": 48
     },
     {
       "date": "2026-11-15",
-      "contributionCount": 3,
+      "contributionCount": 0,
       "weekday": 0,
       "weekIndex": 49
     },
     {
       "date": "2026-11-16",
-      "contributionCount": 7,
+      "contributionCount": 0,
       "weekday": 1,
       "weekIndex": 49
     },
     {
       "date": "2026-11-17",
-      "contributionCount": 8,
+      "contributionCount": 0,
       "weekday": 2,
       "weekIndex": 49
     },
     {
       "date": "2026-11-18",
-      "contributionCount": 4,
+      "contributionCount": 0,
       "weekday": 3,
       "weekIndex": 49
     },
     {
       "date": "2026-11-19",
-      "contributionCount": 1,
+      "contributionCount": 0,
       "weekday": 4,
       "weekIndex": 49
     },
     {
       "date": "2026-11-20",
-      "contributionCount": 16,
+      "contributionCount": 0,
       "weekday": 5,
       "weekIndex": 49
     },
@@ -2138,7 +2138,7 @@
     },
     {
       "date": "2026-11-25",
-      "contributionCount": 1,
+      "contributionCount": 0,
       "weekday": 3,
       "weekIndex": 50
     },
@@ -2156,122 +2156,112 @@
     },
     {
       "date": "2026-11-28",
-      "contributionCount": 2,
+      "contributionCount": 0,
       "weekday": 6,
       "weekIndex": 50
     },
     {
       "date": "2026-11-29",
-      "contributionCount": 32,
+      "contributionCount": 0,
       "weekday": 0,
       "weekIndex": 51
     },
     {
       "date": "2026-11-30",
-      "contributionCount": 66,
+      "contributionCount": 0,
       "weekday": 1,
       "weekIndex": 51
     },
     {
       "date": "2026-12-01",
-      "contributionCount": 27,
+      "contributionCount": 0,
       "weekday": 2,
       "weekIndex": 51
     },
     {
       "date": "2026-12-02",
-      "contributionCount": 29,
+      "contributionCount": 0,
       "weekday": 3,
       "weekIndex": 51
     },
     {
       "date": "2026-12-03",
-      "contributionCount": 16,
+      "contributionCount": 0,
       "weekday": 4,
       "weekIndex": 51
     },
     {
       "date": "2026-12-04",
-      "contributionCount": 0,
+      "contributionCount": 2,
       "weekday": 5,
       "weekIndex": 51
     },
     {
       "date": "2026-12-05",
-      "contributionCount": 0,
+      "contributionCount": 2,
       "weekday": 6,
       "weekIndex": 51
     },
     {
       "date": "2026-12-06",
-      "contributionCount": 0,
+      "contributionCount": 10,
       "weekday": 0,
       "weekIndex": 52
     },
     {
       "date": "2026-12-07",
-      "contributionCount": 0,
+      "contributionCount": 32,
       "weekday": 1,
       "weekIndex": 52
     },
     {
       "date": "2026-12-08",
-      "contributionCount": 0,
+      "contributionCount": 15,
       "weekday": 2,
       "weekIndex": 52
     }
   ],
   "languages": [
     {
-      "name": "Dart",
-      "bytes": 3162476,
-      "percent": 53.03750841059678
-    },
-    {
-      "name": "Python",
-      "bytes": 609659,
-      "percent": 10.224518491237886
-    },
-    {
-      "name": "Kotlin",
-      "bytes": 568453,
-      "percent": 9.533457572019193
-    },
-    {
-      "name": "Rust",
-      "bytes": 452220,
-      "percent": 7.584127769962547
+      "name": "HTML",
+      "bytes": 39905,
+      "percent": 63.69411501811623
     },
     {
       "name": "JavaScript",
-      "bytes": 360108,
-      "percent": 6.039328386594297
+      "bytes": 16478,
+      "percent": 26.30125616510511
+    },
+    {
+      "name": "PLpgSQL",
+      "bytes": 6268,
+      "percent": 10.004628816778663
     }
   ],
   "repositories": [
     {
-      "name": "yt-dlp-host",
-      "url": "https://github.com/Vasysik/yt-dlp-host",
-      "description": "Self-hosted, Dockerized API for yt-dlp with async downloads, worker queues, quotas, JSON/SQLite storage and FFmpeg processing.",
-      "stars": 36,
-      "forks": 36,
-      "language": "Python"
-    },
-    {
-      "name": "KeyCursor",
-      "url": "https://github.com/Vasysik/KeyCursor",
-      "description": "Turn Android hardware keys into a real mouse and touch cursor with 8-way movement, drag, scrolling, cursor customization, and landscape-aware controls.",
-      "stars": 3,
-      "forks": 1,
-      "language": "Java"
-    },
-    {
-      "name": "orex-ray",
-      "url": "https://github.com/Vasysik/orex-ray",
-      "description": "Cross-platform Xray client for Windows and Android with TUN VPN, system proxy, split tunneling, balancers, watchdog, diagnostics and secure profile storage.",
-      "stars": 3,
+      "name": "AisyarMC12",
+      "url": "https://github.com/AisyarMC12/AisyarMC12",
+      "description": "",
+      "stars": 0,
       "forks": 0,
-      "language": "Dart"
+      "language": "JavaScript"
+    },
+    {
+      "name": "ME-License",
+      "url": "https://github.com/AisyarMC12/ME-License",
+      "description": "License for mods, resource packs, and more. This is my creation.",
+      "stars": 0,
+      "forks": 0,
+      "language": "—"
+    },
+    {
+      "name": "RustMods",
+      "url": "https://github.com/AisyarMC12/RustMods",
+      "description": "",
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML"
     }
   ]
 }
