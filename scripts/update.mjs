@@ -176,7 +176,7 @@ function renderHero(data, mode) {
   let s = svgStart(W, H, c, `AisyarMC12 profile observation record (${mode})`);
   s += `<path d="M22 35H360 M430 35H898" stroke="${c.hair}"/><text x="22" y="25" fill="${c.muted}" class="m label">OBSERVATION RECORD / 004</text>`;
   s += `<text x="22" y="79" fill="${c.phosphor}" class="m" font-size="31" font-weight="700">AISYARMC12</text>`;
-  s += `<text x="22" y="102" fill="${c.muted}" class="m small">github.com/AisyarMC12  ·  EL PSY KONGROO</text>`;
+  s += `<text x="22" y="102" fill="${c.muted}" class="m small">github.com/AisyarMC12  ·  I am from Indonesia</text>`;
   const metrics = [['REPOS', data.user.repositories], ['FOLLOWERS', data.user.followers], ['STARS', data.totals.stars], ['FORKS', data.totals.forks]];
   let x = 22;
   for (const [k, v] of metrics) {
