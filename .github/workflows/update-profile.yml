@@ -24,7 +24,7 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           PROFILE_TOKEN: ${{ secrets.PROFILE_TOKEN }}
-          GITHUB_LOGIN: Vasysik
+          GITHUB_LOGIN: AisyarMC12
         run: node scripts/update.mjs
       - name: Commit changed graphics
         run: |
@@ -37,4 +37,3 @@ jobs:
           git add assets/generated
           git commit -m "chore(profile): update observation data [skip ci]"
           git push
-          
