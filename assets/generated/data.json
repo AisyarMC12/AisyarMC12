@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-09T03:47:49.663Z",
+  "generatedAt": "2026-12-09T21:08:12.548Z",
   "year": 2026,
   "range": {
-    "from": "2025-12-09T03:47:49.000Z",
-    "to": "2026-12-09T03:47:49.663Z"
+    "from": "2025-12-09T21:08:12.000Z",
+    "to": "2026-12-09T21:08:12.548Z"
   },
   "user": {
     "login": "AisyarMC12",
     "name": "Aisyar MC",
     "url": "https://github.com/AisyarMC12",
-    "repositories": 3,
+    "repositories": 2,
     "followers": 1
   },
   "totals": {
-    "contributions": 66,
-    "commits": 59,
+    "contributions": 22,
+    "commits": 17,
     "pullRequests": 2,
     "issues": 0,
     "reviews": 0,
@@ -22,7 +22,7 @@
     "stars": 0,
     "forks": 0
   },
-  "divergence": "1.398424",
+  "divergence": "0.764265",
   "calendar": [
     {
       "date": "2025-12-09",
@@ -2198,25 +2198,25 @@
     },
     {
       "date": "2026-12-06",
-      "contributionCount": 10,
+      "contributionCount": 1,
       "weekday": 0,
       "weekIndex": 52
     },
     {
       "date": "2026-12-07",
-      "contributionCount": 32,
+      "contributionCount": 2,
       "weekday": 1,
       "weekIndex": 52
     },
     {
       "date": "2026-12-08",
-      "contributionCount": 19,
+      "contributionCount": 13,
       "weekday": 2,
       "weekIndex": 52
     },
     {
       "date": "2026-12-09",
-      "contributionCount": 0,
+      "contributionCount": 1,
       "weekday": 3,
       "weekIndex": 52
     }
@@ -2224,21 +2224,24 @@
   "languages": [
     {
       "name": "HTML",
-      "bytes": 39905,
-      "percent": 63.689032175689476
+      "bytes": 388766,
+      "percent": 95.93262413972644
     },
     {
       "name": "JavaScript",
       "bytes": 16483,
-      "percent": 26.307137385086822
-    },
-    {
-      "name": "PLpgSQL",
-      "bytes": 6268,
-      "percent": 10.003830439223698
+      "percent": 4.06737586027356
     }
   ],
   "repositories": [
+    {
+      "name": "Minevex",
+      "url": "https://github.com/AisyarMC12/Minevex",
+      "description": "Minevex is a remaster of Minecraft using HTML, CSS, and JavaScript.",
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML"
+    },
     {
       "name": "AisyarMC12",
       "url": "https://github.com/AisyarMC12/AisyarMC12",
@@ -2246,22 +2249,6 @@
       "stars": 0,
       "forks": 0,
       "language": "JavaScript"
-    },
-    {
-      "name": "ME-License",
-      "url": "https://github.com/AisyarMC12/ME-License",
-      "description": "License for mods, resource packs, and more. This is my creation.",
-      "stars": 0,
-      "forks": 0,
-      "language": "—"
-    },
-    {
-      "name": "RustMods",
-      "url": "https://github.com/AisyarMC12/RustMods",
-      "description": "",
-      "stars": 0,
-      "forks": 0,
-      "language": "HTML"
     }
   ]
 }
