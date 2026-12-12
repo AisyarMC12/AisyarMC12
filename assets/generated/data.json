@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-12T21:38:38.591Z",
+  "generatedAt": "2026-12-12T22:17:04.795Z",
   "year": 2026,
   "range": {
-    "from": "2025-12-12T21:38:38.000Z",
-    "to": "2026-12-12T21:38:38.591Z"
+    "from": "2025-12-12T22:17:04.000Z",
+    "to": "2026-12-12T22:17:04.795Z"
   },
   "user": {
     "login": "AisyarMC12",
     "name": "Aisyar MC",
     "url": "https://github.com/AisyarMC12",
-    "repositories": 1,
+    "repositories": 2,
     "followers": 1
   },
   "totals": {
-    "contributions": 24,
+    "contributions": 25,
     "commits": 19,
     "pullRequests": 3,
     "issues": 0,
@@ -22,7 +22,7 @@
     "stars": 0,
     "forks": 0
   },
-  "divergence": "0.994971",
+  "divergence": "0.446208",
   "calendar": [
     {
       "date": "2025-12-12",
@@ -2216,7 +2216,7 @@
     },
     {
       "date": "2026-12-12",
-      "contributionCount": 1,
+      "contributionCount": 2,
       "weekday": 6,
       "weekIndex": 52
     }
@@ -2225,10 +2225,23 @@
     {
       "name": "JavaScript",
       "bytes": 16483,
-      "percent": 100
+      "percent": 69.40502758010864
+    },
+    {
+      "name": "Python",
+      "bytes": 7266,
+      "percent": 30.594972419891363
     }
   ],
   "repositories": [
+    {
+      "name": "zip2mcpack",
+      "url": "https://github.com/AisyarMC12/zip2mcpack",
+      "description": "Website that can convert java resourcepacks that require ETF and EMF to bedrock mcpack.",
+      "stars": 0,
+      "forks": 0,
+      "language": "Python"
+    },
     {
       "name": "AisyarMC12",
       "url": "https://github.com/AisyarMC12/AisyarMC12",
