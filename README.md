@@ -27,13 +27,21 @@
 
 ### Tech Stack
 
+#### Systems & Native Development
+![Rust](https://img.shields.io/badge/-Rust-000000?logo=rust&logoColor=white&style=for-the-badge)
+![Cargo](https://img.shields.io/badge/-Cargo-000000?logo=rust&logoColor=white&style=for-the-badge)
+![Android NDK](https://img.shields.io/badge/-Android_NDK-3DDC84?logo=android&logoColor=white&style=for-the-badge)
+![C](https://img.shields.io/badge/-Native_Android-3DDC84?logo=android&logoColor=white&style=for-the-badge)
+
 #### Web Development
 ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?logo=javascript&logoColor=black&style=for-the-badge)
 ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?logo=typescript&logoColor=white&style=for-the-badge)
 ![HTML5](https://img.shields.io/badge/-HTML5-E34F26?logo=html5&logoColor=white&style=for-the-badge)
 ![CSS3](https://img.shields.io/badge/-CSS3-1572B6?logo=css3&style=for-the-badge)
 
-#### Backend
+#### Tools & Automation
+![Git](https://img.shields.io/badge/-Git-F05032?logo=git&logoColor=white&style=for-the-badge)
+![GitHub Actions](https://img.shields.io/badge/-GitHub_Actions-2088FF?logo=githubactions&logoColor=white&style=for-the-badge)
 ![Node.js](https://img.shields.io/badge/-Node.js-339933?logo=node.js&logoColor=white&style=for-the-badge)
 
 #### Practicing
@@ -43,7 +51,7 @@
 
 ### Active Projects
 
-[![Minevex](https://img.shields.io/badge/build-MineRustling-brightgreen?logo=github)](https://aisyarmc12.github.io/MineRustling)
+[![MineRustling](https://img.shields.io/badge/build-MineRustling-brightgreen?logo=github)](https://github.com/AisyarMC12/MineRustling)
 
 ---
 
