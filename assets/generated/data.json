@@ -1,28 +1,28 @@
 {
-  "generatedAt": "2026-12-12T05:54:16.167Z",
+  "generatedAt": "2026-12-12T18:06:18.071Z",
   "year": 2026,
   "range": {
-    "from": "2025-12-12T05:54:16.000Z",
-    "to": "2026-12-12T05:54:16.167Z"
+    "from": "2025-12-12T18:06:18.000Z",
+    "to": "2026-12-12T18:06:18.071Z"
   },
   "user": {
     "login": "AisyarMC12",
     "name": "Aisyar MC",
     "url": "https://github.com/AisyarMC12",
-    "repositories": 2,
+    "repositories": 1,
     "followers": 1
   },
   "totals": {
-    "contributions": 146,
-    "commits": 138,
-    "pullRequests": 5,
+    "contributions": 25,
+    "commits": 19,
+    "pullRequests": 3,
     "issues": 0,
     "reviews": 0,
     "restricted": 0,
     "stars": 0,
     "forks": 0
   },
-  "divergence": "0.647522",
+  "divergence": "0.446208",
   "calendar": [
     {
       "date": "2025-12-12",
@@ -2198,50 +2198,37 @@
     },
     {
       "date": "2026-12-09",
-      "contributionCount": 1,
+      "contributionCount": 0,
       "weekday": 3,
       "weekIndex": 52
     },
     {
       "date": "2026-12-10",
-      "contributionCount": 11,
+      "contributionCount": 0,
       "weekday": 4,
       "weekIndex": 52
     },
     {
       "date": "2026-12-11",
-      "contributionCount": 111,
+      "contributionCount": 1,
       "weekday": 5,
       "weekIndex": 52
     },
     {
       "date": "2026-12-12",
-      "contributionCount": 1,
+      "contributionCount": 2,
       "weekday": 6,
       "weekIndex": 52
     }
   ],
   "languages": [
     {
-      "name": "Rust",
-      "bytes": 26520,
-      "percent": 61.67011603841593
-    },
-    {
       "name": "JavaScript",
       "bytes": 16483,
-      "percent": 38.32988396158407
+      "percent": 100
     }
   ],
   "repositories": [
-    {
-      "name": "Minevex",
-      "url": "https://github.com/AisyarMC12/Minevex",
-      "description": "",
-      "stars": 0,
-      "forks": 0,
-      "language": "Rust"
-    },
     {
       "name": "AisyarMC12",
       "url": "https://github.com/AisyarMC12/AisyarMC12",
