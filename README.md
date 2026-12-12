@@ -51,7 +51,7 @@
 
 ### Active Projects
 
-[![MineRustling](https://img.shields.io/badge/build-MineRustling-brightgreen?logo=github)](https://github.com/AisyarMC12/MineRustling)
+[![none](https://img.shields.io/badge/build-none-brightgreen?logo=)]()
 
 ---
 
