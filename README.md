@@ -43,7 +43,7 @@
 
 ### Active Projects
 
-[![Minevex](https://img.shields.io/badge/build-Minevex-brightgreen?logo=github)](https://aisyarmc12.github.io/Minevex)
+[![Minevex](https://img.shields.io/badge/build-MineRustling-brightgreen?logo=github)](https://aisyarmc12.github.io/MineRustling)
 
 ---
 
