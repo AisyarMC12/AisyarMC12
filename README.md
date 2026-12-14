@@ -51,7 +51,9 @@
 
 ### Active Projects
 
-[![none](https://img.shields.io/badge/build-none-brightgreen?logo=)]()
+[![Github](https://img.shields.io/badge/Github-Verdant-green?style=for-the-badge&logo=Github)](https://github.com/AisyarMC12/Verdant)
+
+[![Github](https://img.shields.io/badge/Github-Zip2mcpack-orange?style=for-the-badge&logo=Github)](https://github.com/AisyarMC12/Zip2mcpack)
 
 ---
 
