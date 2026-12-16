@@ -1,15 +1,3 @@
-<div align="center">
-
-[![🌐 Translate README](https://img.shields.io/badge/🌐_Translate-README-579b35?style=for-the-badge&logo=googletranslate&logoColor=white)](https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fgithub.com%2FAisyarMC12%2FAisyarMC12%2Fblob%2Fmain%2FREADME.md)
-
-**Choose your language / Pilih bahasa:**
-
-[🇮🇩 Indonesia](https://translate.google.com/translate?sl=auto&tl=id&u=https%3A%2F%2Fgithub.com%2FAisyarMC12%2FAisyarMC12%2Fblob%2Fmain%2FREADME.md) · [🇺🇸 English](https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fgithub.com%2FAisyarMC12%2FAisyarMC12%2Fblob%2Fmain%2FREADME.md) · [🇯🇵 日本語](https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2FAisyarMC12%2FAisyarMC12%2Fblob%2Fmain%2FREADME.md) · [🇰🇷 한국어](https://translate.google.com/translate?sl=auto&tl=ko&u=https%3A%2F%2Fgithub.com%2FAisyarMC12%2FAisyarMC12%2Fblob%2Fmain%2FREADME.md) · [🇨🇳 中文](https://translate.google.com/translate?sl=auto&tl=zh-CN&u=https%3A%2F%2Fgithub.com%2FAisyarMC12%2FAisyarMC12%2Fblob%2Fmain%2FREADME.md) · [🇪🇸 Español](https://translate.google.com/translate?sl=auto&tl=es&u=https%3A%2F%2Fgithub.com%2FAisyarMC12%2FAisyarMC12%2Fblob%2Fmain%2FREADME.md) · [🇫🇷 Français](https://translate.google.com/translate?sl=auto&tl=fr&u=https%3A%2F%2Fgithub.com%2FAisyarMC12%2FAisyarMC12%2Fblob%2Fmain%2FREADME.md)
-
-</div>
-
----
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/generated/hero-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/generated/hero-light.svg">
