@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-16T05:58:26.527Z",
+  "generatedAt": "2026-12-16T15:19:03.792Z",
   "year": 2026,
   "range": {
-    "from": "2025-12-16T05:58:26.000Z",
-    "to": "2026-12-16T05:58:26.527Z"
+    "from": "2025-12-16T15:19:03.000Z",
+    "to": "2026-12-16T15:19:03.792Z"
   },
   "user": {
     "login": "AisyarMC12",
     "name": "Aisyar MC",
     "url": "https://github.com/AisyarMC12",
-    "repositories": 2,
+    "repositories": 1,
     "followers": 1
   },
   "totals": {
-    "contributions": 62,
-    "commits": 54,
+    "contributions": 30,
+    "commits": 24,
     "pullRequests": 4,
     "issues": 0,
     "reviews": 0,
@@ -22,7 +22,7 @@
     "stars": 0,
     "forks": 0
   },
-  "divergence": "1.008642",
+  "divergence": "1.848523",
   "calendar": [
     {
       "date": "2025-12-16",
@@ -2192,19 +2192,19 @@
     },
     {
       "date": "2026-12-12",
-      "contributionCount": 2,
+      "contributionCount": 1,
       "weekday": 6,
       "weekIndex": 51
     },
     {
       "date": "2026-12-13",
-      "contributionCount": 32,
+      "contributionCount": 4,
       "weekday": 0,
       "weekIndex": 52
     },
     {
       "date": "2026-12-14",
-      "contributionCount": 5,
+      "contributionCount": 1,
       "weekday": 1,
       "weekIndex": 52
     },
@@ -2216,32 +2216,19 @@
     },
     {
       "date": "2026-12-16",
-      "contributionCount": 0,
+      "contributionCount": 1,
       "weekday": 3,
       "weekIndex": 52
     }
   ],
   "languages": [
     {
-      "name": "Python",
-      "bytes": 33785,
-      "percent": 67.20975570939764
-    },
-    {
       "name": "JavaScript",
       "bytes": 16483,
-      "percent": 32.790244290602374
+      "percent": 100
     }
   ],
   "repositories": [
-    {
-      "name": "zip2mcpack",
-      "url": "https://github.com/AisyarMC12/zip2mcpack",
-      "description": "Website that can convert java resourcepacks that require ETF and EMF to bedrock mcpack.",
-      "stars": 0,
-      "forks": 0,
-      "language": "Python"
-    },
     {
       "name": "AisyarMC12",
       "url": "https://github.com/AisyarMC12/AisyarMC12",
