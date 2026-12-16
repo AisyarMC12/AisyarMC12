@@ -1,59 +1,65 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" shape-rendering="crispEdges">
 <defs>
- <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#170f32"/><stop offset=".42" stop-color="#702b60"/><stop offset=".72" stop-color="#ff713e"/><stop offset="1" stop-color="#ffc46b"/></linearGradient>
- <radialGradient id="sun"><stop stop-color="#fffbd0"/><stop offset=".28" stop-color="#ffe58b"/><stop offset="1" stop-color="#ff8b39" stop-opacity="0"/></radialGradient>
- <linearGradient id="water" x2="0" y2="1"><stop stop-color="#9a426e"/><stop offset=".45" stop-color="#432d56"/><stop offset="1" stop-color="#171d37"/></linearGradient>
- <linearGradient id="mount" x2="0" y2="1"><stop stop-color="#5c345b"/><stop offset="1" stop-color="#20213b"/></linearGradient>
- <linearGradient id="wood" x2="0" y2="1"><stop stop-color="#65402e"/><stop offset="1" stop-color="#241b25"/></linearGradient>
- <filter id="glow"><feGaussianBlur stdDeviation="20" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
- <filter id="soft"><feGaussianBlur stdDeviation="5"/></filter>
- <pattern id="pixels" width="64" height="64" patternUnits="userSpaceOnUse"><path d="M0 0h64v64H0z" fill="none" stroke="#fff" stroke-opacity=".025" stroke-width="2"/></pattern>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#19243b"/><stop offset=".6" stop-color="#65415f"/><stop offset="1" stop-color="#d18a78"/></linearGradient>
+ <linearGradient id="ground" x2="0" y2="1"><stop stop-color="#526a4a"/><stop offset="1" stop-color="#182c2b"/></linearGradient>
+ <linearGradient id="mist" x2="0" y2="1"><stop stop-color="#f8b6ce" stop-opacity=".23"/><stop offset="1" stop-color="#f8b6ce" stop-opacity="0"/></linearGradient>
+ <style>
+ .crown{transform-box:fill-box;transform-origin:50% 100%;animation:sway 5.5s ease-in-out infinite alternate}
+ .slow{animation-duration:7s}.fast{animation-duration:4.6s}
+ .petal{animation:drift 9s linear infinite}
+ .petal.p2{animation-delay:-3s}.petal.p3{animation-delay:-6s}
+ @keyframes sway{0%{transform:rotate(-1.7deg)}100%{transform:rotate(2.2deg)}}
+ @keyframes drift{0%{transform:translate(0,0) rotate(0);opacity:0}12%{opacity:.9}85%{opacity:.75}100%{transform:translate(230px,390px) rotate(180deg);opacity:0}}
+ </style>
 </defs>
 <rect width="1920" height="1080" fill="url(#sky)"/>
-<g fill="#ffbd9b" opacity=".23" filter="url(#soft)"><path d="M0 300l180-90 100 40 140-100 190 100 140-40 160 90H0z"/><path d="M1000 250l140-70 110 40 180-100 130 90 180-30 180 100H1000z"/></g>
-<circle cx="860" cy="535" r="260" fill="url(#sun)" filter="url(#glow)"/><rect x="824" y="499" width="72" height="72" fill="#fff5b4" opacity=".95"/>
-<g fill="#332440"><path d="M0 600l160-150 110 90 160-190 180 170 140-100 170 160v300H0z"/><path d="M930 650l180-180 140 100 130-210 170 170 140-90 230 180v300H930z"/></g>
-<path d="M0 710l230-130 160 90 190-110 170 90 170-90 180 130 180-100 170 80 270-130v340H0z" fill="url(#mount)"/>
-<g opacity=".9"><path d="M0 780q220-80 430-10t430 0 420-15 640 20v305H0z" fill="#263b37"/><path d="M0 835q260-60 500 0t500-10 480 0 440 10v245H0z" fill="#1c332f"/></g>
-<path d="M0 730q360-20 650 70t560 0 710-30v310H0z" fill="url(#water)"/>
-<g opacity=".5" stroke="#ffc477" stroke-width="5"><path d="M690 770h350M760 795h250M820 825h190M940 860h250M1060 900h230M700 940h420M1250 985h260"/></g>
-<g fill="#ffb6bd" opacity=".6"><path d="M80 520h230v40H80zM120 475h180v45H120zM1380 430h220v40h-220zM1490 390h190v40h-190z"/></g>
-<!-- blocky cherry trees -->
-<g>
- <path d="M210 790V330h70v460M250 470l-140-130 50-55 150 130M260 540l150-160 55 60-150 160" fill="#30202a"/>
- <path d="M25 360h160v90H25zM90 270h190v100H90zM220 210h190v120H220zM350 290h150v100H350zM0 450h170v90H0zM340 400h180v100H340z" fill="#a72f69"/>
- <path d="M60 290h150v70H60zM170 180h180v90H170zM310 245h170v80H310zM15 400h180v70H15zM370 350h130v70H370z" fill="#e65b91"/>
- <path d="M110 230h110v50H110zM255 145h120v55H255zM390 290h90v55h-90z" fill="#ff9db9"/>
+<!-- distant blocky hills -->
+<path d="M0 560h130v-80h130v50h130v-90h170v100h130v-55h140v75h160v-90h160v80h130v-60h160v70h140v-50h170v120H0z" fill="#34364e"/>
+<path d="M0 660h190v-75h170v60h180v-100h170v90h190v-65h170v75h160v-100h180v85h150v-65h160v95h200v220H0z" fill="#30423f"/>
+<rect y="760" width="1920" height="320" fill="url(#ground)"/>
+<path d="M0 820h1920v28H0zM0 920h1920v20H0z" fill="#71814d" opacity=".45"/>
+<!-- far cherry grove silhouettes -->
+<g fill="#a64f7c" opacity=".8">
+ <path d="M100 600h100v-120h-100zM50 500h200v-90H50zM130 400h160v-70H130z"/>
+ <path d="M1490 590h110v-120h-110zM1440 480h220v-90h-220zM1510 380h170v-80h-170z"/>
+ <path d="M760 620h90v-100h-90zM720 540h180v-70H720zM770 460h130v-70H770z"/>
 </g>
-<g>
- <path d="M1700 790V350h78v440M1730 520l-130-140 50-50 150 140M1750 550l140-130 55 60-145 140" fill="#2d202c"/>
- <path d="M1510 350h180v100h-180zM1640 260h190v110h-190zM1790 330h130v110h-130zM1460 450h170v90h-170zM1740 440h180v100h-180z" fill="#a72f69"/>
- <path d="M1540 300h150v65h-150zM1690 200h160v80h-160zM1810 270h110v70h-110zM1470 410h150v65h-150z" fill="#e65b91"/>
- <path d="M1660 230h100v45h-100zM1820 300h85v45h-85z" fill="#ff9db9"/>
+<!-- left foreground trunk -->
+<path d="M245 920h110V510h-55V340h-75v240h20z" fill="#49302f"/>
+<path d="M280 600l-130-130-45 45 160 160M320 550l130-160 50 40-145 180" fill="#49302f"/>
+<g class="crown slow">
+ <path d="M20 430h170v-90H20zM75 330h190v-90H75zM200 270h190v-90H200zM350 360h170v-90H350zM0 520h180v-90H0zM330 480h190v-90H330z" fill="#9f4777"/>
+ <path d="M45 390h160v-80H45zM130 285h190v-75H130zM260 220h170v-70H260zM380 330h140v-75H380zM0 480h150v-75H0z" fill="#d66c9d"/>
+ <path d="M95 280h100v-45H95zM275 175h100v-45H275zM420 280h75v-45h-75z" fill="#f39bb8"/>
+ <path d="M60 350h35v35H60zM215 240h30v30h-30zM390 365h25v25h-25z" fill="#ffd0db"/>
 </g>
-<!-- lantern-lit Japanese-inspired Minecraft lodge -->
-<g>
- <path d="M1280 620h480v260h-480z" fill="#30232b" stroke="#171621" stroke-width="18"/>
- <path d="M1230 620l285-210 300 210z" fill="#30202b" stroke="#160f20" stroke-width="22"/>
- <path d="M1190 620h670v40h-670z" fill="#8b4a36"/><path d="M1280 650h480v24h-480z" fill="#d47b4d"/>
- <path d="M1340 675h45v205h-45zM1640 675h45v205h-45z" fill="#68402e"/>
- <path d="M1430 690h190v190h-190z" fill="#4b2d32" stroke="#1a1724" stroke-width="12"/>
- <path d="M1450 710h70v150h-70zM1530 710h70v150h-70z" fill="#ffb54e" filter="url(#glow)"/>
- <path d="M1430 770h190M1520 690v190" stroke="#542e2b" stroke-width="12"/>
- <path d="M1360 560h360v30h-360z" fill="#6b4032"/><path d="M1390 530h300v30h-300z" fill="#38232c"/>
- <path d="M1480 400h65v95h-65zM1550 400h65v95h-65z" fill="#6a3b31"/>
- <path d="M1430 420l155-115 165 115z" fill="#291d2b" stroke="#171321" stroke-width="16"/>
- <path d="M1400 420h380v28h-380z" fill="#b76a46"/>
+<!-- central trees -->
+<path d="M895 880h78V530h-78zM920 600l-105-100 38-40 100 100" fill="#46302f"/>
+<g class="crown fast">
+ <path d="M700 540h180v-85H700zM790 450h180v-95H790zM920 500h180v-90H920zM850 350h170v-80H850z" fill="#9b4774"/>
+ <path d="M730 500h160v-70H730zM820 410h170v-70H820zM940 455h150v-70H940zM880 320h130v-60H880z" fill="#d66c9d"/>
+ <path d="M855 345h90v-40h-90zM980 420h70v-40h-70z" fill="#f5a5c0"/>
 </g>
-<!-- bridge -->
-<g fill="none" stroke="#4b2c2b" stroke-width="24"><path d="M500 780q220-120 430 0t430 0"/><path d="M520 730v100M650 700v95M800 700v95M950 720v95M1100 735v95M1250 730v100"/></g>
-<path d="M480 760q220-120 450 0t450 0" fill="none" stroke="#d28a57" stroke-width="18"/>
-<!-- lanterns -->
-<g filter="url(#glow)"><g fill="#ffb84c"><rect x="145" y="650" width="30" height="55"/><rect x="470" y="690" width="28" height="50"/><rect x="1170" y="700" width="28" height="50"/><rect x="1810" y="620" width="32" height="60"/></g></g>
-<g fill="#ffe0a0"><rect x="150" y="660" width="20" height="34"/><rect x="475" y="698" width="18" height="30"/><rect x="1175" y="708" width="18" height="30"/><rect x="1816" y="630" width="20" height="38"/></g>
-<!-- drifting petals / sparks -->
-<g fill="#ffb4d1" opacity=".9"><rect x="520" y="260" width="12" height="12"/><rect x="680" y="360" width="10" height="10"/><rect x="1100" y="290" width="14" height="9"/><rect x="1260" y="490" width="12" height="12"/><rect x="980" y="190" width="10" height="10"/><rect x="400" y="560" width="14" height="10"/><rect x="1880" y="500" width="10" height="10"/></g>
-<g fill="#ffd88c" opacity=".85"><circle cx="600" cy="480" r="4"/><circle cx="1020" cy="430" r="3"/><circle cx="1150" cy="520" r="4"/><circle cx="1350" cy="340" r="3"/><circle cx="740" cy="600" r="4"/><circle cx="190" cy="600" r="3"/><circle cx="1770" cy="560" r="4"/></g>
-<rect width="1920" height="1080" fill="url(#pixels)"/>
-<rect width="1920" height="1080" fill="none" stroke="#120f20" stroke-width="50"/>
+<!-- right foreground tree -->
+<path d="M1580 940h115V530h-70V360h-75v260h30z" fill="#422d2e"/>
+<path d="M1610 650l-160-145 40-45 160 145M1660 570l140-150 45 45-150 160" fill="#422d2e"/>
+<g class="crown slow">
+ <path d="M1320 470h180v-95h-180zM1420 370h210v-100h-210zM1590 300h220v-90h-220zM1750 400h170v-100h-170zM1300 560h170v-90h-170zM1680 500h220v-90h-220z" fill="#9c4776"/>
+ <path d="M1350 430h170v-80h-170zM1460 330h190v-80h-190zM1620 260h190v-70h-190zM1770 360h150v-75h-150zM1310 520h150v-70h-150z" fill="#d66c9d"/>
+ <path d="M1490 275h100v-45h-100zM1660 210h100v-45h-100zM1800 310h80v-40h-80z" fill="#f4a4c0"/>
+ <path d="M1370 390h30v30h-30zM1540 300h25v25h-25zM1800 410h28v28h-28z" fill="#ffd0df"/>
+</g>
+<!-- grass blocks and tiny flowers -->
+<g fill="#7e9a58"><path d="M0 1000h160v-25H0zM280 1020h130v-35H280zM590 1005h170v-25H590zM1050 1020h180v-30h-180zM1370 1000h160v-28h-160zM1710 1025h210v-35h-210z"/></g>
+<g fill="#f3b5ce"><rect x="190" y="970" width="16" height="16"/><rect x="510" y="990" width="14" height="14"/><rect x="1200" y="970" width="18" height="18"/><rect x="1740" y="980" width="16" height="16"/></g>
+<!-- wind-blown pixel petals -->
+<g fill="#ffc0d5">
+ <rect class="petal" x="300" y="180" width="13" height="13"/>
+ <rect class="petal p2" x="1080" y="260" width="11" height="11"/>
+ <rect class="petal p3" x="1500" y="150" width="14" height="14"/>
+ <rect class="petal p2" x="680" y="680" width="10" height="10"/>
+ <rect class="petal p3" x="1750" y="650" width="12" height="12"/>
+</g>
+<rect width="1920" height="1080" fill="url(#mist)"/>
+<rect width="1920" height="1080" fill="none" stroke="#101827" stroke-width="34" opacity=".4"/>
 </svg>
