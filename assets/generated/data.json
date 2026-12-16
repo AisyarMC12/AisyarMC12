@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-16T17:17:20.814Z",
+  "generatedAt": "2026-12-16T20:00:52.739Z",
   "year": 2026,
   "range": {
-    "from": "2025-12-16T17:17:20.000Z",
-    "to": "2026-12-16T17:17:20.814Z"
+    "from": "2025-12-16T20:00:52.000Z",
+    "to": "2026-12-16T20:00:52.739Z"
   },
   "user": {
     "login": "AisyarMC12",
     "name": "Aisyar MC",
     "url": "https://github.com/AisyarMC12",
-    "repositories": 1,
+    "repositories": 2,
     "followers": 1
   },
   "totals": {
@@ -2225,10 +2225,33 @@
     {
       "name": "JavaScript",
       "bytes": 16483,
-      "percent": 100
+      "percent": 52.58741704951506
+    },
+    {
+      "name": "CMake",
+      "bytes": 7584,
+      "percent": 24.196018376722815
+    },
+    {
+      "name": "C++",
+      "bytes": 4746,
+      "percent": 15.141653905053598
+    },
+    {
+      "name": "PowerShell",
+      "bytes": 2531,
+      "percent": 8.074910668708526
     }
   ],
   "repositories": [
+    {
+      "name": "Lumaline",
+      "url": "https://github.com/AisyarMC12/Lumaline",
+      "description": "Lumaline is a Luma Light Minecraft java mod port.",
+      "stars": 0,
+      "forks": 0,
+      "language": "CMake"
+    },
     {
       "name": "AisyarMC12",
       "url": "https://github.com/AisyarMC12/AisyarMC12",
