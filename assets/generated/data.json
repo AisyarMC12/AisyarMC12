@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-23T06:05:23.721Z",
+  "generatedAt": "2026-12-23T13:53:28.872Z",
   "year": 2026,
   "range": {
-    "from": "2025-12-23T06:05:23.000Z",
-    "to": "2026-12-23T06:05:23.721Z"
+    "from": "2025-12-23T13:53:28.000Z",
+    "to": "2026-12-23T13:53:28.872Z"
   },
   "user": {
     "login": "AisyarMC12",
@@ -2224,28 +2224,28 @@
   "languages": [
     {
       "name": "Kotlin",
-      "bytes": 38013,
-      "percent": 40.44022213238579
+      "bytes": 40578,
+      "percent": 39.32700787935764
     },
     {
       "name": "Rust",
-      "bytes": 23677,
-      "percent": 25.188833804974575
+      "bytes": 30295,
+      "percent": 29.3610257702484
     },
     {
       "name": "JavaScript",
       "bytes": 16483,
-      "percent": 17.53547947828677
+      "percent": 15.974840329130362
     },
     {
       "name": "CMake",
       "bytes": 7584,
-      "percent": 8.06825677142067
+      "percent": 7.3501904420387465
     },
     {
       "name": "C++",
       "bytes": 4746,
-      "percent": 5.049043596672269
+      "percent": 4.599684050358109
     }
   ],
   "repositories": [
