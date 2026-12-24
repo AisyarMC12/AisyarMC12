@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-24T06:11:30.816Z",
+  "generatedAt": "2026-12-24T18:10:42.215Z",
   "year": 2026,
   "range": {
-    "from": "2025-12-24T06:11:30.000Z",
-    "to": "2026-12-24T06:11:30.816Z"
+    "from": "2025-12-24T18:10:42.000Z",
+    "to": "2026-12-24T18:10:42.215Z"
   },
   "user": {
     "login": "AisyarMC12",
     "name": "Aisyar MC",
     "url": "https://github.com/AisyarMC12",
-    "repositories": 3,
+    "repositories": 2,
     "followers": 1
   },
   "totals": {
-    "contributions": 129,
-    "commits": 120,
+    "contributions": 57,
+    "commits": 49,
     "pullRequests": 5,
     "issues": 0,
     "reviews": 0,
@@ -22,7 +22,7 @@
     "stars": 1,
     "forks": 0
   },
-  "divergence": "1.992003",
+  "divergence": "1.004959",
   "calendar": [
     {
       "date": "2025-12-24",
@@ -2204,13 +2204,13 @@
     },
     {
       "date": "2026-12-22",
-      "contributionCount": 58,
+      "contributionCount": 0,
       "weekday": 2,
       "weekIndex": 52
     },
     {
       "date": "2026-12-23",
-      "contributionCount": 15,
+      "contributionCount": 1,
       "weekday": 3,
       "weekIndex": 52
     },
@@ -2223,45 +2223,32 @@
   ],
   "languages": [
     {
-      "name": "Kotlin",
-      "bytes": 40578,
-      "percent": 39.32700787935764
-    },
-    {
-      "name": "Rust",
-      "bytes": 30295,
-      "percent": 29.3610257702484
-    },
-    {
       "name": "JavaScript",
       "bytes": 16483,
-      "percent": 15.974840329130362
+      "percent": 52.58741704951506
     },
     {
       "name": "CMake",
       "bytes": 7584,
-      "percent": 7.3501904420387465
+      "percent": 24.196018376722815
     },
     {
       "name": "C++",
       "bytes": 4746,
-      "percent": 4.599684050358109
+      "percent": 15.141653905053598
+    },
+    {
+      "name": "PowerShell",
+      "bytes": 2531,
+      "percent": 8.074910668708526
     }
   ],
   "repositories": [
     {
-      "name": "rustmine",
-      "url": "https://github.com/AisyarMC12/rustmine",
-      "description": "",
-      "stars": 1,
-      "forks": 0,
-      "language": "Kotlin"
-    },
-    {
       "name": "Lumaline",
       "url": "https://github.com/AisyarMC12/Lumaline",
       "description": "",
-      "stars": 0,
+      "stars": 1,
       "forks": 0,
       "language": "CMake"
     },
