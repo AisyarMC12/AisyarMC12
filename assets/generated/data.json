@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-26T11:46:16.616Z",
+  "generatedAt": "2026-12-26T13:12:07.728Z",
   "year": 2026,
   "range": {
-    "from": "2025-12-26T11:46:16.000Z",
-    "to": "2026-12-26T11:46:16.616Z"
+    "from": "2025-12-26T13:12:07.000Z",
+    "to": "2026-12-26T13:12:07.728Z"
   },
   "user": {
     "login": "AisyarMC12",
@@ -2225,22 +2225,22 @@
     {
       "name": "JavaScript",
       "bytes": 16483,
-      "percent": 43.18878553648631
+      "percent": 43.19557640399381
     },
     {
       "name": "C++",
       "bytes": 11518,
-      "percent": 30.17948382025416
+      "percent": 30.1842291464661
     },
     {
       "name": "CMake",
-      "bytes": 7633,
-      "percent": 20
+      "bytes": 7627,
+      "percent": 19.98742105401085
     },
     {
       "name": "PowerShell",
       "bytes": 2531,
-      "percent": 6.631730643259531
+      "percent": 6.632773395529233
     }
   ],
   "repositories": [
