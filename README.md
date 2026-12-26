@@ -51,7 +51,7 @@
 
 ### Active Projects
 
-[![Github](https://img.shields.io/badge/Build-Lumaline{Pause}-orange?style=for-the-badge&logo=Github)](https://github.com/AisyarMC12/Lumaline)
+[![Github](https://img.shields.io/badge/Build-NONE-orange?style=for-the-badge&logo=Github)]()
 
 ---
 
